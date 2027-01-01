@@ -7,9 +7,9 @@ Allow: /
 # About this site
 # Healing with Attia — Online Therapy & Marriage Counseling in Pakistan & for the Pakistani diaspora
 
-Therapist: Attia Altaf, Integrative Psychotherapist. CPCAB (UK) Level 3 and Level 4 counselling qualifications; Level 5 in progress. 8+ years' experience. Sessions in Urdu, English and Punjabi.
+Therapist: Attia Altaf, Integrative Psychotherapist. CPCAB (UK) Level 3 and Level 4 counselling qualifications; Level 5 in progress. 8+ years' experience. Sessions in Urdu and English.
 Services: Online therapy for depression, anxiety, OCD (including religious OCD / waswasa), trauma & PTSD, postnatal depression, burnout, marriage counseling, pre-marital counseling
-Languages: Urdu, English, Punjabi
+Languages: Urdu, English
 Format: Online via Zoom, 50-minute sessions, every day, 4pm–8pm Pakistan time (PKT), no waiting list, booking via WhatsApp
 Fees: listed on https://www.healingwithattia.com/services.html and on each country page (UK, UAE, Saudi Arabia).
 Serving: Pakistan (Islamabad, Lahore, Karachi & nationwide) and the Pakistani diaspora in the UK, UAE (Dubai, Abu Dhabi), Saudi Arabia (Riyadh, Jeddah), and worldwide
@@ -36,7 +36,6 @@ Locations:
 - https://www.healingwithattia.com/online-therapy-uk.html — UK diaspora
 - https://www.healingwithattia.com/therapy-dubai-uae.html — Dubai & UAE
 - https://www.healingwithattia.com/online-therapy-saudi-arabia.html — Saudi Arabia (Riyadh & Jeddah)
-- https://www.healingwithattia.com/online-therapy-pakistanis-abroad.html — Pakistanis elsewhere abroad (Canada, Australia, Europe, Qatar, US), with local session times
 
 About & booking:
 - https://www.healingwithattia.com/about.html — Therapist credentials & profile
